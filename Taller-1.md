@@ -1,6 +1,9 @@
 1. Una captura de pantalla de la página principal con el nombre del estudiante. 
 
-<img width="1468" height="797" alt="Captura de pantalla 2025-08-02 a la(s) 12 06 14 p m" src="https://github.com/user-attachments/assets/065d6c0b-e668-40c8-b2e8-6d8a090992a8" />
+<img width="1470" height="792" alt="Captura de pantalla 2025-08-02 a la(s) 2 00 36 p m" src="https://github.com/user-attachments/assets/a87e67de-1413-428b-a8f9-ce76b00f571a" />
+
+<img width="1468" height="797" alt="Captura de pantalla 2025-08-02 a la(s) 12 07 02 p m" src="https://github.com/user-attachments/assets/189199e5-402d-4e6b-9a65-2ed3f94a5e9b" />
+
 
 2. Una captura de pantalla de la página About 
 
