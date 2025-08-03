@@ -20,3 +20,16 @@
 4. Una captura de la pantalla de la lista de las películas que coinciden con un nombre buscado. 
  
 <img width="1470" height="792" alt="Captura de pantalla 2025-08-02 a la(s) 1 53 15 p m" src="https://github.com/user-attachments/assets/84ab8a90-a1ed-45b2-afff-fa0da24ca777" />
+
+5. Una captura de pantalla de la rama main en GitHub, donde se vea su contenido
+y commits.
+
+<img width="1470" height="792" alt="Captura de pantalla 2025-08-03 a la(s) 10 10 28 a m" src="https://github.com/user-attachments/assets/179de0ad-dadb-4a50-b113-861cc7665001" />
+
+<img width="1470" height="792" alt="Captura de pantalla 2025-08-03 a la(s) 10 10 42 a m" src="https://github.com/user-attachments/assets/d94735cf-8f6c-4177-8d6f-6c7d10316d33" />
+
+<img width="1470" height="792" alt="Captura de pantalla 2025-08-03 a la(s) 10 12 40 a m" src="https://github.com/user-attachments/assets/43a045d6-6edc-4cc9-819a-6742c68cb2a5" />
+
+<img width="1470" height="792" alt="Captura de pantalla 2025-08-03 a la(s) 10 12 46 a m" src="https://github.com/user-attachments/assets/0822b273-1ddc-46c6-8617-59a27dfa1709" />
+
+
