@@ -32,4 +32,10 @@ y commits.
 
 <img width="1470" height="792" alt="Captura de pantalla 2025-08-03 a la(s) 10 12 46 a m" src="https://github.com/user-attachments/assets/0822b273-1ddc-46c6-8617-59a27dfa1709" />
 
+6. Una captura de pantalla de la rama development en GitHub, donde se vea su contenido
+y commits.
+
+<img width="1470" height="792" alt="Captura de pantalla 2025-08-03 a la(s) 10 22 55 a m" src="https://github.com/user-attachments/assets/ab4e48c4-cde1-4381-b47c-4860b6e84161" />
+
+
 
