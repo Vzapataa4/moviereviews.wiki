@@ -8,7 +8,8 @@
 
 3. Una captura de pantalla de las “News” donde las novedades estén en Horizontal Cards de Bootstrap.
 <img width="1470" height="889" alt="Captura de pantalla 2025-08-25 a la(s) 5 30 08 p m" src="https://github.com/user-attachments/assets/e475bcb5-0419-4c47-818c-2121d9544569" />
-<img width="519" height="805" alt="Captura de pantalla 2025-08-25 a la(s) 5 48 01 p m" src="https://github.com/user-attachments/assets/99f7419a-c08f-4f2f-9c5d-3bc937437754" />
+<img width="518" height="771" alt="Captura de pantalla 2025-08-25 a la(s) 5 48 01 p m  (1)" src="https://github.com/user-attachments/assets/303f6871-9746-49dd-98dc-54710c2c16be" />
+
 
 4. Una captura de pantalla de la gráfica de películas por año.
 
