@@ -3,7 +3,8 @@
 
 <img width="1470" height="889" alt="Captura de pantalla 2025-08-25 a la(s) 5 31 21 p m" src="https://github.com/user-attachments/assets/2e81310d-eb47-4ccd-a47e-045067f0b3b7" />
 <img width="1470" height="889" alt="Captura de pantalla 2025-08-25 a la(s) 5 02 20 p m" src="https://github.com/user-attachments/assets/9768871e-54eb-44db-bd28-622bf1c0e7a1" />
-![Captura de pantalla 2025-08-25 a la(s) 5 48 06 p m](https://github.com/user-attachments/assets/fe07ea15-dc70-4123-acf8-3b68225bb898)
+<img width="518" height="768" alt="Captura de pantalla 2025-08-25 a la(s) 5 48 06 p m" src="https://github.com/user-attachments/assets/76b2cc93-91f6-4714-91e9-0da08dc26964" />
+
 
 3. Una captura de pantalla de las “News” donde las novedades estén en Horizontal Cards de Bootstrap.
 <img width="1470" height="889" alt="Captura de pantalla 2025-08-25 a la(s) 5 30 08 p m" src="https://github.com/user-attachments/assets/e475bcb5-0419-4c47-818c-2121d9544569" />
