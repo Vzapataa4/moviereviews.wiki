@@ -12,11 +12,12 @@
 
 
 4. Una captura de pantalla de la gráfica de películas por año.
+<img width="1470" height="767" alt="Captura de pantalla 2025-08-25 a la(s) 6 47 55 p m  (1)" src="https://github.com/user-attachments/assets/32535d37-cc15-4239-9c9e-8602fd17dd65" />
 
-<img width="1470" height="805" alt="Captura de pantalla 2025-08-25 a la(s) 6 47 55 p m" src="https://github.com/user-attachments/assets/5f041f0a-3958-4fa0-90cd-23c28042f575" />
 
 5. Una captura de pantalla de la gráfica de películas por género
-<img width="1470" height="805" alt="Captura de pantalla 2025-08-25 a la(s) 6 47 58 p m" src="https://github.com/user-attachments/assets/4884b345-3e2e-4e59-a302-3260eb67da9d" />
+<img width="1466" height="775" alt="Captura de pantalla 2025-08-25 a la(s) 6 47 58 p m  (1)" src="https://github.com/user-attachments/assets/56756bd3-b9f7-4a0d-bf76-873e96393d73" />
+
 
 6. Enviar un formulario a otra página 
 ![Captura de pantalla 2025-08-25 a la(s) 6 56 05 p m](https://github.com/user-attachments/assets/9c07ad17-6972-4dea-90d7-e31c75ce6f9c)
